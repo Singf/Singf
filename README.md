@@ -2,8 +2,9 @@
 
 <h2 align="center">Hi, I’m Singf.</h2>
 
-<p align="center"><a href="https://github.com/Singf">GitHub</a></p>
-<!-- Add verified public links for Email, LinkedIn and ORCID here. -->
+<p align="center">
+  <a href="https://github.com/Singf"><img src="./assets/github.svg" height="30" alt="GitHub" align="middle"></a><img src="./assets/divider.svg" alt="" height="30" align="middle"><a href="mailto:singfro@gmail.com"><img src="./assets/email.svg" height="30" alt="Email" align="middle"></a><img src="./assets/divider.svg" alt="" height="30" align="middle"><a href="https://www.linkedin.com/in/seunghwan-ji"><img src="./assets/linkedin.svg" height="30" alt="LinkedIn" align="middle"></a><img src="./assets/divider.svg" alt="" height="30" align="middle"><a href="https://orcid.org/0009-0002-4909-3458"><img src="./assets/orcid.svg" height="30" alt="ORCID" align="middle"></a>
+</p>
 
 <br>
 
@@ -16,9 +17,7 @@ I’m curious about how memory shapes an agent’s decisions, especially when in
 
 ## Tech knowledge
 
-| Area | Tools & skills |
-| :--- | :--- |
-| Languages | `Python` · `C++` · `Bash` |
-| ML & retrieval | `PyTorch` · `Transformers` · `BGE-M3` |
-| Data processing | `API ingestion` · `Deduplication` · `Validation` |
-| Inference & tools | `vLLM` · `FastAPI` · `Linux` · `Git` |
+<picture>
+  <source media="(max-width: 620px)" srcset="./assets/tech-mobile.svg">
+  <img src="./assets/tech.svg" width="800" alt="Languages: Python, C++, Bash. ML &amp; retrieval: PyTorch, Transformers, BGE-M3. Data processing: API ingestion, deduplication, validation. Inference &amp; tools: vLLM, FastAPI, Linux, Git.">
+</picture>
