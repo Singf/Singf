@@ -1,3 +1,5 @@
+![Singf — Understanding how language models fail.](./Singf-Lakeside.gif)
+
 <h2 align="center">Hi, I’m Singf.</h2>
 
 <p align="center"><a href="https://github.com/Singf">GitHub</a></p>
