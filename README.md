@@ -19,5 +19,5 @@ I’m curious about how memory shapes an agent’s decisions, especially when in
 
 <picture>
   <source media="(max-width: 620px)" srcset="./assets/tech-mobile.svg">
-  <img src="./assets/tech.svg" width="624" alt="Languages: Python, C++, Bash. Machine learning: PyTorch, Transformers, CUDA. Retrieval &amp; agents: LangGraph, Qdrant, MCP. Evaluation &amp; tracking: MLflow, Ragas, pytest. Inference &amp; serving: vLLM, ONNX Runtime, FastAPI. Data processing: pandas, Airflow, Spark. Infrastructure: Docker, Kubernetes, Linux.">
+  <img src="./assets/tech.svg" width="715" alt="Languages: Python, C++, Bash, SQL. Machine learning: PyTorch, Transformers, CUDA, scikit-learn. Retrieval &amp; agents: LangGraph, Qdrant, MCP, FAISS. Evaluation &amp; tracking: MLflow, Ragas, pytest, W&amp;B. Inference &amp; serving: vLLM, ONNX Runtime, FastAPI, TensorRT. Data processing: pandas, Airflow, Spark, NumPy. Infrastructure: Docker, Kubernetes, Linux, Prometheus.">
 </picture>
